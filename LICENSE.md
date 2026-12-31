@@ -31,6 +31,8 @@ port on a website, in a launcher, in an app store or in any other product that b
   - Roboto Flex, the launcher's font, [SIL Open Font License 1.1](https://openfontlicense.org) (its text is inside the app, `assets/launcher/OFL.txt`);
   - the C++ library of the Android NDK (LLVM's libc++), [Apache License 2.0 with LLVM exceptions](https://llvm.org/LICENSE.txt), and
     the Kotlin standard library, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+  - the Rust packages in the launcher's mod installer, under the MIT license, the Apache License 2.0, the zlib and BSD licenses:
+    [LICENSES.md](https://github.com/ZloiKILLER/nfshp2-moddingtool/blob/main/LICENSES.md) of the NFSHP2 Modding Tool lists them, `libc` aside.
 - **Patches and mods by other authors** that the port applies are theirs (see Credits in [README.md](README.md)).
 
 ---
